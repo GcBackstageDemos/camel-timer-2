@@ -1,0 +1,25 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: "camel-timer-2"
+  description: "A cool quarkus app"
+  tags:
+    - java
+  links:
+    - url: https://devspaces.apps.cluster-lsmgk.lsmgk.sandbox2841.opentlc.com/?storageType=per-workspace#https://github.com/GcBackstageDemos/camel-timer-2
+      title: OpenShift Dev Spaces
+      icon: web
+    - url: https://hawtio-online.apps.cluster-lsmgk.lsmgk.sandbox2841.opentlc.com/
+      title: HawtIO
+      icon: web
+  annotations:
+    backstage.io/kubernetes-id: "camel-timer-2"
+    janus-idp.io/tekton : "camel-timer-2"    
+    backstage.io/source-location: 'url:https://github.com/GcBackstageDemos/camel-timer-2'
+    backstage.io/techdocs-ref: 'url:https://github.com/GcBackstageDemos/camel-timer-2'
+    argocd/app-selector: backstage-name=camel-timer-2
+    backstage.io/kubernetes-label-selector: 'app.kubernetes.io/instance=camel-timer-2'
+spec:
+  type: service
+  lifecycle: experimental
+  owner: 'user:admin'
