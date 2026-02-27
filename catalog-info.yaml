@@ -13,11 +13,12 @@ metadata:
       title: HawtIO
       icon: web
   annotations:
+    argocd/app-selector: "backstage-name=camel-timer-2"
+    janus-idp.io/tekton : "camel-timer-2"   
     backstage.io/kubernetes-id: "camel-timer-2"
-    janus-idp.io/tekton : "camel-timer-2"    
+    backstage.io/kubernetes-namespace: "camel-examples" 
     backstage.io/source-location: 'url:https://github.com/GcBackstageDemos/camel-timer-2'
     backstage.io/techdocs-ref: 'url:https://github.com/GcBackstageDemos/camel-timer-2'
-    argocd/app-selector: backstage-name=camel-timer-2
     backstage.io/kubernetes-label-selector: 'app.kubernetes.io/instance=camel-timer-2'
 spec:
   type: service
